@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر القطع الإلكترونية</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">متجر القطع الإلكترونية</div>
+                <nav>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#products">المنتجات</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                        <li class="cart-icon" id="cartIcon">
+                            🛒 <span class="cart-count">0</span>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>أفضل القطع الإلكترونية بأسعار منافسة</h1>
+            <p>اكتشف مجموعتنا الواسعة من القطع الإلكترونية عالية الجودة مع خدمة توصيل سريعة وآمنة</p>
+            <a href="#products" class="btn">تصفح المنتجات</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <div class="container">
+            <h2 class="section-title">منتجاتنا</h2>
+            <div class="products-grid" id="productsGrid">
+                <!-- سيتم ملء هذا القسم بالمنتجات ديناميكياً -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>متجر القطع الإلكترونية</h3>
+                    <p>نوفر أفضل القطع الإلكترونية بجودة عالية وأسعار مناسبة مع خدمة عملاء متميزة.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#products">المنتجات</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>طرق الدفع</h3>
+                    <ul>
+                        <li>بطاقات الائتمان</li>
+                        <li>الدفع عند الاستلام</li>
+                        <li>التحويل البنكي</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>اتصل بنا</h3>
+                    <ul>
+                        <li>الهاتف: 0598000890</li>
+                        <li>البريد الإلكتروني: <a href="mailto:ayham@asfour.com">ayham@asfour.com</a></li>
+                        <li>واتساب: <a href="https://wa.me/0598000890" target="_blank" rel="noopener">0598000890</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2023 متجر القطع الإلكترونية. جميع الحقوق محفوظة. ايهم</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">&times;</button>
+            <h2>سلة التسوق</h2>
+            <div id="cartItems">
+                <!-- سيتم ملء هذا القسم بالمنتجات المضافة إلى السلة -->
+            </div>
+            <div id="cartTotal">
+                <p>المجموع: <span id="totalAmount">0</span>شيكل</p>
+            </div>
+            <div style="display: flex; gap: 10px; margin-top: 20px;">
+                <button class="btn btn-primary" id="checkoutBtn">إتمام الشراء</button>
+                <button class="btn" id="whatsappBtn">طلب عبر واتساب</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
